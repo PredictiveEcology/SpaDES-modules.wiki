@@ -1,6 +1,6 @@
 **NOTE:** some of these are not yet publicly available
 
-- [BiomassSpeciesData] (https://github.com/CeresBarros/BiomassSpeciesData)
+- BiomassSpeciesData] (https://github.com/CeresBarros/BiomassSpeciesData)
 - [Boreal_FireSenseDataPrep](https://github.com/achubaty/Boreal_FireSenseDataPrep)
 - [Boreal_LandisBS_R](https://github.com/eliotmcintire/LandWeb/tree/development/m/Boreal_LandisBS_R)
 - [Boreal_LBMRDataPrep](https://github.com/eliotmcintire/Boreal_LBMRDataPrep)
