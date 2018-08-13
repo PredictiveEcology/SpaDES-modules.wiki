@@ -5,10 +5,13 @@
 - [Boreal_LandisBS_R](https://github.com/eliotmcintire/LandWeb/tree/development/m/Boreal_LandisBS_R)
 - [Boreal_LBMRDataPrep](https://github.com/eliotmcintire/Boreal_LBMRDataPrep)
 - [CanadaWide_fireSense](https://github.com/achubaty/CanadaWide_fireSense)
-- ECCC_CaribouPM
-- ECCC_ScenarioBuilder
-- ECCC_CaribouProj
-- ECCC_CaribouPred
+- Caribou
+
+    - [ECCC_CaribouPM](https://github.com/eliotmcintire/ECCC_CaribouPM)
+    - [ECCC_ScenarioBuilder](https://github.com/eliotmcintire/ECCC_ScenarioBuilder)
+    - [ECCC_CaribouPopnProjection](https://github.com/eliotmcintire/ECCC_CaribouPopnProjection)
+    - [ECCC_CaribouPopnPredictors](https://github.com/eliotmcintire/ECCC_CaribouPopnPredictors)
+
 - [fireDataPrep](https://github.com/eliotmcintire/LandWeb/tree/development/m/fireDataPrep)
 - [fireNull](https://github.com/eliotmcintire/LandWeb/tree/development/m/fireNull)
 - [fireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/fireSense)
