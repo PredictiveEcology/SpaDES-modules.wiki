@@ -4,7 +4,6 @@
 - [Boreal_FireSenseDataPrep](https://github.com/achubaty/Boreal_FireSenseDataPrep)
 - [Boreal_LandisBS_R](https://github.com/eliotmcintire/LandWeb/tree/development/m/Boreal_LandisBS_R)
 - [Boreal_LBMRDataPrep](https://github.com/eliotmcintire/Boreal_LBMRDataPrep)
-- [LandR_BiomassFuels](https://github.com/CeresBarros/LandR_BiomassFuels)
 - [CanadaWide_fireSense](https://github.com/achubaty/CanadaWide_fireSense)
 - ECCC_CaribouPM
 - ECCC_ScenarioBuilder
@@ -17,7 +16,7 @@
 - fireSpread
 - [forestSuccessionFireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/forestSuccessionFireSense)
 - [LandMine](https://github.com/PredictiveEcology/LandMine)
-- LandR_BiomassFuels
+- [LandR_BiomassFuels](https://github.com/CeresBarros/LandR_BiomassFuels)
 - [LandWebDataPrep](https://github.com/eliotmcintire/LandWeb/tree/development/m/LandWebDataPrep)
 - [LandWebOutput](https://github.com/eliotmcintire/LandWeb/tree/development/m/LandWebOutput)
 - [LandWebProprietaryData](https://github.com/eliotmcintire/LandWeb/tree/development/m/LandWebProprietaryData)
