@@ -3,7 +3,6 @@
 - [BiomassSpeciesData](https://github.com/CeresBarros/BiomassSpeciesData)
 - [Boreal_FireSenseDataPrep](https://github.com/achubaty/Boreal_FireSenseDataPrep)
 - [Boreal_LandisBS_R](https://github.com/eliotmcintire/LandWeb/tree/development/m/Boreal_LandisBS_R)
-- [Boreal_LBMRDataPrep](https://github.com/eliotmcintire/Boreal_LBMRDataPrep)
 - [CanadaWide_fireSense](https://github.com/achubaty/CanadaWide_fireSense)
 
 - Caribou
@@ -17,7 +16,7 @@
 
     - [fireDataPrep](https://github.com/eliotmcintire/LandWeb/tree/development/m/fireDataPrep)
     - [fireNull](https://github.com/eliotmcintire/LandWeb/tree/development/m/fireNull)
-    - FireSense
+    - [fireSense](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense)
         - Escape
             - [fireSense_EscapeFit](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_EscapeFit)
             - [fireSense_EscapePredict](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_EscapePredict)
@@ -40,7 +39,9 @@
 
 - Vegetation Dynamics
 
-    - [LBMR](https://github.com/eliotmcintire/LBMR)
+    - LandR_Biomass
+        - [LBMR](https://github.com/eliotmcintire/LBMR)
+
     - [forestSuccessionFireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/forestSuccessionFireSense)
 
 - Fire Fuels
