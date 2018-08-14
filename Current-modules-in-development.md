@@ -1,16 +1,14 @@
-**NOTE:** some of these are not yet publicly available
+**NOTE:** some of these are not yet publicly available. Please write to the contact person to gain access.
 
 ### Unclassified 
-- [BiomassSpeciesData](https://github.com/CeresBarros/BiomassSpeciesData)
-- [Boreal_FireSenseDataPrep](https://github.com/achubaty/Boreal_FireSenseDataPrep)
-- [Boreal_LandisBS_R](https://github.com/eliotmcintire/LandWeb/tree/development/m/Boreal_LandisBS_R)
+- [BiomassSpeciesData](https://github.com/CeresBarros/BiomassSpeciesData) (CeresBarros - private)
 - [CanadaWide_fireSense](https://github.com/achubaty/CanadaWide_fireSense)
-- canDEM
-- canWind
+- canDEM (Alex Chubaty - private)
+- canWind (Alex Chubaty - private)
 
 ### Caribou
 
-- Environment and Climate Change Canada
+- Environment and Climate Change Canada (private - Glenn Sutherland)
     - [ECCC_CaribouPM](https://github.com/eliotmcintire/ECCC_CaribouPM)
     - [ECCC_ScenarioBuilder](https://github.com/eliotmcintire/ECCC_ScenarioBuilder)
     - [ECCC_CaribouPopnProjection](https://github.com/eliotmcintire/ECCC_CaribouPopnProjection)
@@ -19,8 +17,8 @@
 ### Fire
 
 - [fireDataPrep](https://github.com/eliotmcintire/LandWeb/tree/development/m/fireDataPrep)
-- [fireNull](https://github.com/eliotmcintire/LandWeb/tree/development/m/fireNull)
-- [fireSense](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense)
+- [fireNull](https://github.com/eliotmcintire/LandWeb/tree/development/m/fireNull) 
+- [fireSense](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense) (Jean Marchal - private)
     - Escape
         - [fireSense_EscapeFit](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_EscapeFit)
         - [fireSense_EscapePredict](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_EscapePredict)
@@ -33,13 +31,13 @@
     - Fire Frequency
         - [fireSense_FrequencyFit](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_FrequencyFit)
         - [fireSense_FrequencyPredict](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_FrequencyPredict)
-    
     - [fireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/fireSense)
+    - [Boreal_FireSenseDataPrep](https://github.com/achubaty/Boreal_FireSenseDataPrep) (CeresBarros - private)
 
 - fireSeverity
 - fireSpread
 - [LandMine](https://github.com/PredictiveEcology/LandMine)
-- Steve Cumming Fire Models (SCFM)
+- Steve Cumming Fire Models (SCFM) (Steve Cumming - private)
     - scfm
 
 ### Fire Fuels
@@ -71,7 +69,9 @@
 
 ### Vegetation Dynamics
 
-- LandR_Biomass
-    - [LBMR](https://github.com/eliotmcintire/LBMR)
+- LandR_Biomass (Biomass Succession Vegetation Model - Eliot McIntire)
+    - [LBMR](https://github.com/eliotmcintire/LBMR) (A derivative of LANDIS-II Biomass Succession - Eliot McIntire - private)
+    - [Boreal_LandisBS_R](https://github.com/eliotmcintire/LandWeb/tree/development/m/Boreal_LandisBS_R) (Eliot McIntire - private)
+
 
 - [forestSuccessionFireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/forestSuccessionFireSense)
