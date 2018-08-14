@@ -44,7 +44,7 @@
 - [makeLeafletTiles](https://github.com/eliotmcintire/LandWeb/tree/development/m/makeLeafletTiles)
 - [timeSinceFire](https://github.com/eliotmcintire/LandWeb/tree/development/m/timeSinceFire)
 
-### LandWeb
+### LandWeb (Alex Chubaty and Eliot McIntire - private)
 
 - [LandWebDataPrep](https://github.com/eliotmcintire/LandWeb/tree/development/m/LandWebDataPrep)
 - [LandWebOutput](https://github.com/eliotmcintire/LandWeb/tree/development/m/LandWebOutput)
@@ -53,7 +53,7 @@
 - [fireNull](https://github.com/eliotmcintire/LandWeb/tree/development/m/fireNull) 
 - [importLandWeb_BAP_Layers](https://github.com/eliotmcintire/LandWeb/tree/development/m/importLandWeb_BAP_Layers)
 
-### Mountain pine beetle ("MPBboreal"):
+### Mountain pine beetle ("MPBboreal") (Alex Chubaty)
 - mpbClimateData
 - mpbManagement
 - mpbMassAttacksData
