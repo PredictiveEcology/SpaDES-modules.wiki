@@ -1,14 +1,8 @@
 **NOTE:** some of these are not yet publicly available. Please write to the contact person to gain access.
 
-### Unclassified 
-- [BiomassSpeciesData](https://github.com/CeresBarros/BiomassSpeciesData) (CeresBarros - private)
-- [CanadaWide_fireSense](https://github.com/achubaty/CanadaWide_fireSense)
-- canDEM (Alex Chubaty - private)
-- canWind (Alex Chubaty - private)
-
 ### Caribou
 
-- Environment and Climate Change Canada (private - Glenn Sutherland)
+- Environment and Climate Change Canada (Glenn Sutherland - private)
     - [ECCC_CaribouPM](https://github.com/eliotmcintire/ECCC_CaribouPM)
     - [ECCC_ScenarioBuilder](https://github.com/eliotmcintire/ECCC_ScenarioBuilder)
     - [ECCC_CaribouPopnProjection](https://github.com/eliotmcintire/ECCC_CaribouPopnProjection)
@@ -36,13 +30,13 @@
 
 - fireSeverity
 - fireSpread
-- [LandMine](https://github.com/PredictiveEcology/LandMine)
+- [LandMine](https://github.com/PredictiveEcology/LandMine) (Eliot McIntire and Dave Andison)
 - Steve Cumming Fire Models (SCFM) (Steve Cumming - private)
     - scfm
 
 ### Fire Fuels
 
-- [LandR_BiomassFuels](https://github.com/CeresBarros/LandR_BiomassFuels)
+- [LandR_BiomassFuels](https://github.com/CeresBarros/LandR_BiomassFuels) (Ceres Barros - private)
 
 ### Helpers
     
@@ -67,6 +61,10 @@
 - mpbRedTopGrowth
 - mpbRedTopSpread
 
+### Carbon 
+
+- [Carbon Budget Model](https://github.com/cboisvenue/RCBM) (Celine Boisvenue - private)
+
 ### Vegetation Dynamics
 
 - LandR_Biomass (Biomass Succession Vegetation Model - Eliot McIntire)
@@ -75,3 +73,10 @@
 
 
 - [forestSuccessionFireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/forestSuccessionFireSense)
+
+### Unclassified 
+- [BiomassSpeciesData](https://github.com/CeresBarros/BiomassSpeciesData) (CeresBarros - private)
+- [CanadaWide_fireSense](https://github.com/achubaty/CanadaWide_fireSense)
+- canDEM (Alex Chubaty - private)
+- canWind (Alex Chubaty - private)
+
