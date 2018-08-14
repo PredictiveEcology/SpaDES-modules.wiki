@@ -39,6 +39,8 @@
 - fireSeverity
 - fireSpread
 - [LandMine](https://github.com/PredictiveEcology/LandMine)
+- Steve Cumming Fire Models (SCFM)
+    - scfm
 
 ### Fire Fuels
 
