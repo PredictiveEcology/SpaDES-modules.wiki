@@ -27,6 +27,7 @@
         - [fireSense_FrequencyPredict](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_FrequencyPredict)
     - [fireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/fireSense)
     - [Boreal_FireSenseDataPrep](https://github.com/achubaty/Boreal_FireSenseDataPrep) (CeresBarros - private)
+    - [CanadaWide_fireSense](https://github.com/achubaty/CanadaWide_fireSense) (Alex Chubaty - private)
 
 - fireSeverity
 - fireSpread
@@ -76,7 +77,6 @@
 
 ### Unclassified 
 - [BiomassSpeciesData](https://github.com/CeresBarros/BiomassSpeciesData) (CeresBarros - private)
-- [CanadaWide_fireSense](https://github.com/achubaty/CanadaWide_fireSense)
 - canDEM (Alex Chubaty - private)
 - canWind (Alex Chubaty - private)
 
