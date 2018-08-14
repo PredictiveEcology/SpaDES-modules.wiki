@@ -4,6 +4,8 @@
 - [Boreal_FireSenseDataPrep](https://github.com/achubaty/Boreal_FireSenseDataPrep)
 - [Boreal_LandisBS_R](https://github.com/eliotmcintire/LandWeb/tree/development/m/Boreal_LandisBS_R)
 - [CanadaWide_fireSense](https://github.com/achubaty/CanadaWide_fireSense)
+- canDEM
+- canWind
 
 - Caribou
 
@@ -29,24 +31,21 @@
         - Fire Frequency
             - [fireSense_FrequencyFit](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_FrequencyFit)
             - [fireSense_FrequencyPredict](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_FrequencyPredict)
-
-
     
         - [fireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/fireSense)
     - fireSeverity
     - fireSpread
     - [LandMine](https://github.com/PredictiveEcology/LandMine)
 
-- Vegetation Dynamics
-
-    - LandR_Biomass
-        - [LBMR](https://github.com/eliotmcintire/LBMR)
-
-    - [forestSuccessionFireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/forestSuccessionFireSense)
-
 - Fire Fuels
 
     - [LandR_BiomassFuels](https://github.com/CeresBarros/LandR_BiomassFuels)
+
+- Helpers
+    
+    - [initBaseMaps](https://github.com/eliotmcintire/LandWeb/tree/development/m/initBaseMaps)
+    - [makeLeafletTiles](https://github.com/eliotmcintire/LandWeb/tree/development/m/makeLeafletTiles)
+    - [timeSinceFire](https://github.com/eliotmcintire/LandWeb/tree/development/m/timeSinceFire)
 
 - LandWeb
 
@@ -56,8 +55,18 @@
     - [LandWebShiny](https://github.com/eliotmcintire/LandWeb/tree/development/m/LandWebShiny)
     - [importLandWeb_BAP_Layers](https://github.com/eliotmcintire/LandWeb/tree/development/m/importLandWeb_BAP_Layers)
 
-- Helpers
-    
-    - [initBaseMaps](https://github.com/eliotmcintire/LandWeb/tree/development/m/initBaseMaps)
-    - [makeLeafletTiles](https://github.com/eliotmcintire/LandWeb/tree/development/m/makeLeafletTiles)
-    - [timeSinceFire](https://github.com/eliotmcintire/LandWeb/tree/development/m/timeSinceFire)
+- Mountain pine beetle ("MPBboreal"):
+    - mpbClimateData
+    - mpbManagement
+    - mpbMassAttacksData
+    - mpbPine
+    - mpbRandomLandscapes
+    - mpbRedTopGrowth
+    - mpbRedTopSpread
+
+- Vegetation Dynamics
+
+    - LandR_Biomass
+        - [LBMR](https://github.com/eliotmcintire/LBMR)
+
+    - [forestSuccessionFireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/forestSuccessionFireSense)
