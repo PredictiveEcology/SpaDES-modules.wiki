@@ -54,14 +54,14 @@
 - [fireNull](https://github.com/eliotmcintire/LandWeb/tree/development/m/fireNull) 
 - [importLandWeb_BAP_Layers](https://github.com/eliotmcintire/LandWeb/tree/development/m/importLandWeb_BAP_Layers)
 
-### Mountain pine beetle ("MPBboreal") (Alex Chubaty)
-- mpbClimateData
-- mpbManagement
-- mpbMassAttacksData
-- mpbPine
-- mpbRandomLandscapes
-- mpbRedTopGrowth
-- mpbRedTopSpread
+### Mountain pine beetle ("MPBboreal") (Alex Chubaty - private)
+- [mpbClimateData](https://github.com/achubaty/mpbClimateData)
+- [mpbManagement](https://github.com/achubaty/mpbManagement)
+- [mpbMassAttacksData](https://github.com/achubaty/mpbMassAttacksData)
+- [mpbPine](https://github.com/achubaty/mpbPine)
+- [mpbRandomLandscapes](https://github.com/achubaty/mpbRandomLandscapes)
+- [mpbRedTopGrowth](https://github.com/achubaty/mpbRedTopGrowth)
+- [mpbRedTopSpread](https://github.com/achubaty/mpbRedTopSpread)
 
 ### Carbon 
 
@@ -78,6 +78,6 @@
 
 ### Unclassified 
 - [BiomassSpeciesData](https://github.com/CeresBarros/BiomassSpeciesData) (CeresBarros - private)
-- canDEM (Alex Chubaty - private)
-- canWind (Alex Chubaty - private)
+- [canDEM](https://github.com/achubaty/canDEM) (Alex Chubaty - private)
+- [canWind](https://github.com/achubaty/canWind) (Alex Chubaty - private)
 
