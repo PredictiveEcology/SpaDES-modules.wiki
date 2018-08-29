@@ -47,12 +47,12 @@
 ### LandWeb (Alex Chubaty and Eliot McIntire - private)
 
 - [LandWeb](https://github.com/eliotmcintire/LandWeb/) (Entire project - private)
-- [LandWebDataPrep](https://github.com/eliotmcintire/LandWeb/tree/development/m/LandWebDataPrep)
-- [LandWebOutput](https://github.com/eliotmcintire/LandWeb/tree/development/m/LandWebOutput)
+- [LandWeb_dataPrep](https://github.com/fRI-Research/LandWeb_dataPrep)
+- [LandWeb_output](https://github.com/fRI-Research/LandWeb_output)
 - [LandWebProprietaryData](https://github.com/eliotmcintire/LandWeb/tree/development/m/LandWebProprietaryData)
-- [LandWebShiny](https://github.com/eliotmcintire/LandWeb/tree/development/m/LandWebShiny)
+- [LandWeb_shiny](https://github.com/fRI-Research/LandWeb_shiny)
 - [fireNull](https://github.com/eliotmcintire/LandWeb/tree/development/m/fireNull) 
-- [importLandWeb_BAP_Layers](https://github.com/eliotmcintire/LandWeb/tree/development/m/importLandWeb_BAP_Layers)
+- [LandWeb_importBAPLayers](https://github.com/achubaty/LandWeb_importBAPLayers)
 
 ### Mountain pine beetle ("MPBboreal") (Alex Chubaty - private)
 - [mpbClimateData](https://github.com/achubaty/mpbClimateData)
