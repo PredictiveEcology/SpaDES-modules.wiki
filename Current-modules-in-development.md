@@ -40,19 +40,15 @@
 
 ### Helpers
     
-- [initBaseMaps](https://github.com/eliotmcintire/LandWeb/tree/development/m/initBaseMaps)
-- [makeLeafletTiles](https://github.com/eliotmcintire/LandWeb/tree/development/m/makeLeafletTiles)
-- [timeSinceFire](https://github.com/eliotmcintire/LandWeb/tree/development/m/timeSinceFire)
+- [timeSinceFire](https://github.com/fRI-Research/timeSinceFire)
 
 ### LandWeb (Alex Chubaty and Eliot McIntire - private)
 
 - [LandWeb](https://github.com/eliotmcintire/LandWeb/) (Entire project - private)
-- [LandWeb_currentConditions](https://github.com/fRI-Research/LandWeb_currentConditions)
-- [LandWeb_dataPrep](https://github.com/fRI-Research/LandWeb_dataPrep)
-- [LandWeb_fireNull](https://github.com/fRI-Research/LandWeb_fireNull) 
-- [LandWeb_importBAPLayers](https://github.com/achubaty/LandWeb_importBAPLayers)
+- [LandWeb_preamble](https://github.com/fRI-Research/LandWeb_preamble)
 - [LandWeb_output](https://github.com/fRI-Research/LandWeb_output)
-- [LandWeb_shiny](https://github.com/fRI-Research/LandWeb_shiny)
+
+LandWeb also uses [BiomassSpeciesData](https://github.com/eliotmcintire/BiomassSpeciesData), [LBMR](https://github.com/eliotmcintire/LBMR), [Boreal_LBMRDataPrep](https://github.com/eliotmcintire/Boreal_LBMRDataPrep), and [Biomass_Regeneration](https://github.com/eliotmcintire/Biomass_regeneration)
 
 ### Mountain pine beetle ("MPBboreal") (Alex Chubaty - private)
 - [mpbClimateData](https://github.com/achubaty/mpbClimateData)
@@ -72,12 +68,12 @@
 - LandR_Biomass (Biomass Succession Vegetation Model - Eliot McIntire)
     - [LBMR](https://github.com/eliotmcintire/LBMR) (A derivative of LANDIS-II Biomass Succession - Eliot McIntire - private)
     - [Boreal_LandisBS_R](https://github.com/eliotmcintire/LandWeb/tree/development/m/Boreal_LandisBS_R) (Eliot McIntire - private)
-
+    - [Boreal_LBMRDataPrep](https://github.com/eliotmcintire/Boreal_LBMRDataPrep) (Eliot McIntire - private)
+    - [Biomass_Regeneration](https://github.com/eliotmcintire/Biomass_regeneration) (Eliot McIntire - private)
 
 - [forestSuccessionFireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/forestSuccessionFireSense)
 
 ### Unclassified 
-- [BiomassSpeciesData](https://github.com/CeresBarros/BiomassSpeciesData) (CeresBarros - private)
+- [BiomassSpeciesData](https://github.com/eliotmcintire/BiomassSpeciesData) (Eliot McIntire - private)
 - [canDEM](https://github.com/achubaty/canDEM) (Alex Chubaty - private)
 - [canWind](https://github.com/achubaty/canWind) (Alex Chubaty - private)
-
