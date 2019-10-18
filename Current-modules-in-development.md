@@ -1,12 +1,36 @@
 **NOTE:** some of these are not yet publicly available. Please write to the contact person to gain access.
 
-### Caribou
+### Species at risk
+
+#### Birds
+
+- boreal songbirds (Tati Micheletti - private)
+
+#### Caribou
 
 - Environment and Climate Change Canada (Glenn Sutherland - private)
     - [ECCC_CaribouPM](https://github.com/eliotmcintire/ECCC_CaribouPM)
     - [ECCC_ScenarioBuilder](https://github.com/eliotmcintire/ECCC_ScenarioBuilder)
     - [ECCC_CaribouPopnProjection](https://github.com/eliotmcintire/ECCC_CaribouPopnProjection)
     - [ECCC_CaribouPopnPredictors](https://github.com/eliotmcintire/ECCC_CaribouPopnPredictors)
+
+- CaribouRSF (private)
+- CaribouTEK (private)
+
+### Multispecies management
+
+- species diversity (Tati Micheletti - private)
+- species trends (Tati Micheletti - private)
+
+### Vegetation Dynamics
+
+- LandR_Biomass (Biomass Succession Vegetation Model - Eliot McIntire)
+    - [LBMR](https://github.com/eliotmcintire/LBMR) (A derivative of LANDIS-II Biomass Succession - Eliot McIntire - private)
+    - [Boreal_LandisBS_R](https://github.com/eliotmcintire/LandWeb/tree/development/m/Boreal_LandisBS_R) (Eliot McIntire - private)
+    - [Boreal_LBMRDataPrep](https://github.com/eliotmcintire/Boreal_LBMRDataPrep) (Eliot McIntire - private)
+    - [Biomass_Regeneration](https://github.com/eliotmcintire/Biomass_regeneration) (Eliot McIntire - private)
+
+- [forestSuccessionFireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/forestSuccessionFireSense)
 
 ### Fire
 
@@ -62,16 +86,6 @@ LandWeb also uses [BiomassSpeciesData](https://github.com/eliotmcintire/BiomassS
 ### Carbon 
 
 - [Carbon Budget Model](https://github.com/cboisvenue/RCBM) (Celine Boisvenue - private)
-
-### Vegetation Dynamics
-
-- LandR_Biomass (Biomass Succession Vegetation Model - Eliot McIntire)
-    - [LBMR](https://github.com/eliotmcintire/LBMR) (A derivative of LANDIS-II Biomass Succession - Eliot McIntire - private)
-    - [Boreal_LandisBS_R](https://github.com/eliotmcintire/LandWeb/tree/development/m/Boreal_LandisBS_R) (Eliot McIntire - private)
-    - [Boreal_LBMRDataPrep](https://github.com/eliotmcintire/Boreal_LBMRDataPrep) (Eliot McIntire - private)
-    - [Biomass_Regeneration](https://github.com/eliotmcintire/Biomass_regeneration) (Eliot McIntire - private)
-
-- [forestSuccessionFireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/forestSuccessionFireSense)
 
 ### Unclassified 
 - [BiomassSpeciesData](https://github.com/eliotmcintire/BiomassSpeciesData) (Eliot McIntire - private)
