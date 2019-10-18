@@ -1,10 +1,11 @@
 **NOTE:** some of these are not yet publicly available. Please write to the contact person to gain access.
 
-### Species at risk
+### Species at risk / conservation
 
 #### Birds
 
 - boreal songbirds (Tati Micheletti - private)
+- waterfowl (Tati Micheletti - private)
 
 #### Caribou
 
@@ -17,8 +18,9 @@
 - CaribouRSF (private)
 - CaribouTEK (private)
 
-### Multispecies management
+#### Multispecies management
 
+- hotspot (conservation priorities) (Tati Micheletti - private)
 - species diversity (Tati Micheletti - private)
 - species trends (Tati Micheletti - private)
 
@@ -31,6 +33,10 @@
     - [Biomass_Regeneration](https://github.com/eliotmcintire/Biomass_regeneration) (Eliot McIntire - private)
 
 - [forestSuccessionFireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/forestSuccessionFireSense)
+
+### Harvesting
+
+- harvest (Greg Paradis - private)
 
 ### Fire
 
