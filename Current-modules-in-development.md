@@ -58,13 +58,7 @@
 - Steve Cumming Fire Models (SCFM) (Steve Cumming - private)
     - scfm
 
-### Fire Fuels
-
 - [LandR_BiomassFuels](https://github.com/CeresBarros/LandR_BiomassFuels) (Ceres Barros - private)
-
-### Helpers
-    
-- [timeSinceFire](https://github.com/fRI-Research/timeSinceFire)
 
 ### LandWeb (Alex Chubaty and Eliot McIntire - private)
 
@@ -87,7 +81,13 @@ LandWeb also uses [BiomassSpeciesData](https://github.com/eliotmcintire/BiomassS
 
 - [Carbon Budget Model](https://github.com/cboisvenue/RCBM) (Celine Boisvenue - private)
 
+### Anthropogenic disturbances
+
+- development (private)
+
 ### Unclassified 
+
 - [BiomassSpeciesData](https://github.com/eliotmcintire/BiomassSpeciesData) (Eliot McIntire - private)
 - [canDEM](https://github.com/achubaty/canDEM) (Alex Chubaty - private)
 - [canWind](https://github.com/achubaty/canWind) (Alex Chubaty - private)
+- [timeSinceFire](https://github.com/fRI-Research/timeSinceFire) ## could be generalized as 'time since disturbance'
