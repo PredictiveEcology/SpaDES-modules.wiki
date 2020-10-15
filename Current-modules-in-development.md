@@ -28,10 +28,12 @@
 
 #### LandR Biomass (Biomass Succession Vegetation Model)
 
-Eliot Mcintire, Yong Luo, Ceres Barros, Alex Chubaty, Ian Eddy, Tati Micheletti
+A derivative of LANDIS-II Biomass Succession.
+
+_Eliot Mcintire, Yong Luo, Ceres Barros, Alex Chubaty, Ian Eddy, Tati Micheletti_
 
 - [Biomass_borealDataPrep](https://github.com/PredictiveEcology/Biomass_borealDataPrep)
-- [Biomass_core](https://github.com/PredictiveEcology/Biomass_core) (A derivative of LANDIS-II Biomass Succession)
+- [Biomass_core](https://github.com/PredictiveEcology/Biomass_core)
 - [Biomass_regeneration](https://github.com/eliotmcintire/Biomass_regeneration)
 - [Biomass_speciesData](https://github.com/PreictiveEcology/Biomass_speciesData)
 
