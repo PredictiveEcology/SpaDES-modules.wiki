@@ -54,6 +54,8 @@ _Eliot McIntire, Yong Luo, Ceres Barros, Alex Chubaty, Ian Eddy, Tati Micheletti
 
 _Jean Marchal, Eliot McIntire, Steve Cumming, Ian Eddy, Tati Micheletti, Ceres Barros, Alex Chubaty_
 
+- [Boreal_FireSenseDataPrep](https://github.com/achubaty/Boreal_FireSenseDataPrep)
+- [fireSense_dataPrepFit](https://github.com/PredictiveEcology/fireSense_dataPrepFit)
 - [fireSense](https://github.com/PredictiveEcology/fireSense)
 - [fireSense_EscapeFit](https://github.com/PredictiveEcology/fireSense_EscapeFit)
 - [fireSense_EscapePredict](https://github.com/PredictiveEcology/fireSense_EscapePredict)
@@ -63,11 +65,6 @@ _Jean Marchal, Eliot McIntire, Steve Cumming, Ian Eddy, Tati Micheletti, Ceres B
 - [fireSense_SpreadPredict](https://github.com/PredictiveEcology/fireSense_SpreadPredict)
 - [fireSense_FrequencyFit](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_FrequencyFit)
 - [fireSense_FrequencyPredict](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_FrequencyPredict)
-
-
-
-- [Boreal_FireSenseDataPrep](https://github.com/achubaty/Boreal_FireSenseDataPrep)
-- [fireSense_dataPrepFit](https://github.com/PredictiveEcology/fireSense_dataPrepFit)
 
 #### Steve Cumming Fire Models (SCFM)
 
