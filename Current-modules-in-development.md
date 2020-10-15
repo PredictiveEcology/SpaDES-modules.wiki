@@ -93,7 +93,7 @@ _Alex Chubaty, Eliot McIntire_
 - [LandWeb_preamble](https://github.com/fRI-Research/LandWeb_preamble)
 - [LandWeb_output](https://github.com/fRI-Research/LandWeb_output)
 
-LandWeb also uses [Biomass_speciesData](https://github.com/PredictiveEcology/Biomass_speciesData), [Biomass_core](https://github.com/PredictiveEcology/Biomass_core), [Biomass_borealDataPrep](https://github.com/PredictiveEcology/Biomass_borealDataPrep), [Biomass_Regeneration](https://github.com/PredictiveEcology/Biomass_regeneration), [LandMine](https://github.com/PredictiveEcology/LandMine) and [timeSinceFire](https://github.com/fRI-Research/timeSinceFire).
+LandWeb also uses [Biomass_speciesData](https://github.com/PredictiveEcology/Biomass_speciesData), [Biomass_core](https://github.com/PredictiveEcology/Biomass_core), [Biomass_borealDataPrep](https://github.com/PredictiveEcology/Biomass_borealDataPrep), [Biomass_regeneration](https://github.com/PredictiveEcology/Biomass_regeneration), [LandMine](https://github.com/PredictiveEcology/LandMine) and [timeSinceFire](https://github.com/fRI-Research/timeSinceFire).
 
 ### Mountain pine beetle ("MPBboreal")
 
