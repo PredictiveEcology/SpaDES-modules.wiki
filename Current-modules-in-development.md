@@ -26,11 +26,16 @@
 
 ### Vegetation Dynamics
 
-- LandR_Biomass (Biomass Succession Vegetation Model - Eliot McIntire)
-    - [Biomass_borealDataPrep](https://github.com/PredictiveEcology/Biomass_borealDataPrep)
-    - [Biomass_core](https://github.com/PredictiveEcology/Biomass_core) (A derivative of LANDIS-II Biomass Succession)
-    - [Biomass_regeneration](https://github.com/eliotmcintire/Biomass_regeneration)
-    - [Biomass_speciesData](https://github.com/PreictiveEcology/Biomass_speciesData)
+#### LandR Biomass (Biomass Succession Vegetation Model)
+
+Eliot Mcintire, Yong Luo, Ceres Barros, Alex Chubaty, Ian Eddy, Tati Micheletti
+
+- [Biomass_borealDataPrep](https://github.com/PredictiveEcology/Biomass_borealDataPrep)
+- [Biomass_core](https://github.com/PredictiveEcology/Biomass_core) (A derivative of LANDIS-II Biomass Succession)
+- [Biomass_regeneration](https://github.com/eliotmcintire/Biomass_regeneration)
+- [Biomass_speciesData](https://github.com/PreictiveEcology/Biomass_speciesData)
+
+#### forestSuccessionFireSense
 
 - [forestSuccessionFireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/forestSuccessionFireSense)
 
