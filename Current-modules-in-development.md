@@ -89,7 +89,8 @@ _Steve Cumming, Eliot McIntire, Ian Eddy_
 
 _Alex Chubaty, Eliot McIntire_
 
-- [LandWeb](https://github.com/PredictiveEcology/LandWeb/)
+Main project repo: [LandWeb](https://github.com/PredictiveEcology/LandWeb/)
+
 - [LandWeb_preamble](https://github.com/fRI-Research/LandWeb_preamble)
 - [LandWeb_output](https://github.com/fRI-Research/LandWeb_output)
 
