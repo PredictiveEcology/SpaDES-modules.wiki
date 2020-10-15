@@ -27,54 +27,58 @@
 ### Vegetation Dynamics
 
 - LandR_Biomass (Biomass Succession Vegetation Model - Eliot McIntire)
-    - [LBMR](https://github.com/eliotmcintire/LBMR) (A derivative of LANDIS-II Biomass Succession - Eliot McIntire - private)
-    - [Boreal_LandisBS_R](https://github.com/eliotmcintire/LandWeb/tree/development/m/Boreal_LandisBS_R) (Eliot McIntire - private)
-    - [Boreal_LBMRDataPrep](https://github.com/eliotmcintire/Boreal_LBMRDataPrep) (Eliot McIntire - private)
-    - [Biomass_Regeneration](https://github.com/eliotmcintire/Biomass_regeneration) (Eliot McIntire - private)
+    - [Biomass_borealDataPrep](https://github.com/PredictiveEcology/Biomass_borealDataPrep)
+    - [Biomass_core](https://github.com/PredictiveEcology/Biomass_core) (A derivative of LANDIS-II Biomass Succession)
+    - [Biomass_regeneration](https://github.com/eliotmcintire/Biomass_regeneration)
+    - [Biomass_speciesData](https://github.com/PreictiveEcology/Biomass_speciesData)
 
 - [forestSuccessionFireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/forestSuccessionFireSense)
 
 ### Harvesting
 
-- harvest (Greg Paradis - private)
+- [Wood Supply Simulation System](https://github.com/gparadis/ws3) (Greg Paradis)
 
 ### Fire
 
-- [fireDataPrep](https://github.com/eliotmcintire/LandWeb/tree/development/m/fireDataPrep)
-- [fireSense](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense) (Jean Marchal - private)
+- [fireSense](https://github.com/PredictiveEcology/fireSense) (Jean Marchal)
     - Escape
-        - [fireSense_EscapeFit](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_EscapeFit)
-        - [fireSense_EscapePredict](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_EscapePredict)
+        - [fireSense_EscapeFit](https://github.com/PredictiveEcology/fireSense_EscapeFit)
+        - [fireSense_EscapePredict](https://github.com/PredictiveEcology/fireSense_EscapePredict)
     - Fire Size
-        - [fireSense_SizeFit](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_SizeFit)
-        - [fireSense_SizePredict](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_SizePredict)
+        - [fireSense_SizeFit](https://github.com/eliotmcintire/PredictiveEcology/fireSense_SizeFit)
+        - [fireSense_SizePredict](https://github.com/PredictiveEcology/fireSense_SizePredict)
     - Fire Spread
-        - [fireSense_SpreadFit](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_SpreadFit)
-        - [fireSense_SpreadPredict](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_SpreadPredict)
+        - [fireSense_SpreadFit](https://github.com/PredictiveEcology/fireSense_SpreadFit)
+        - [fireSense_SpreadPredict](https://github.com/PredictiveEcology/fireSense_SpreadPredict)
     - Fire Frequency
         - [fireSense_FrequencyFit](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_FrequencyFit)
         - [fireSense_FrequencyPredict](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_FrequencyPredict)
-    - [fireSense](https://github.com/eliotmcintire/McIntire-lab/tree/master/modulesPrivate/fireSense)
     - [Boreal_FireSenseDataPrep](https://github.com/achubaty/Boreal_FireSenseDataPrep) (CeresBarros - private)
-    - [CanadaWide_fireSense](https://github.com/achubaty/CanadaWide_fireSense) (Alex Chubaty - private)
+    - [fireSense_dataPrepFit](https://github.com/PredictiveEcology/fireSense_dataPrepFit)
 
 - fireSeverity
-- fireSpread
 - [LandMine](https://github.com/PredictiveEcology/LandMine) (Eliot McIntire and Dave Andison)
 - Steve Cumming Fire Models (SCFM) (Steve Cumming - private)
-    - scfm
+    - [ageModule](https://github.com/PredictiveEcology/scfm/tree/master/modules/ageModule)
+    - [scfmDriver](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmDriver)
+    - [scfmEscape](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmEscape)
+    - [scfmIgnition](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmIginition)
+    - [scfmLandcoverInit](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmLandcoverInit)
+    - [scfmRegime](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmRegime)
+    - [scfmSpread](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmSpread)
 
-- [LandR_BiomassFuels](https://github.com/CeresBarros/LandR_BiomassFuels) (Ceres Barros - private)
+- [Biomass_Fuels](https://github.com/PredictiveEcology/Biomass_fuels) (Ceres Barros)
 
 ### LandWeb (Alex Chubaty and Eliot McIntire - private)
 
-- [LandWeb](https://github.com/eliotmcintire/LandWeb/) (Entire project - private)
+- [LandWeb](https://github.com/PredictiveEcology/LandWeb/)
 - [LandWeb_preamble](https://github.com/fRI-Research/LandWeb_preamble)
 - [LandWeb_output](https://github.com/fRI-Research/LandWeb_output)
 
-LandWeb also uses [BiomassSpeciesData](https://github.com/eliotmcintire/BiomassSpeciesData), [LBMR](https://github.com/eliotmcintire/LBMR), [Boreal_LBMRDataPrep](https://github.com/eliotmcintire/Boreal_LBMRDataPrep), [Biomass_Regeneration](https://github.com/eliotmcintire/Biomass_regeneration), [LandMine](https://github.com/PredictiveEcology/LandMine) and [timeSinceFire](https://github.com/fRI-Research/timeSinceFire).
+LandWeb also uses [Biomass_speciesData](https://github.com/PredictiveEcology/Biomass_speciesData), [Biomass_core](https://github.com/PredictiveEcology/Biomass_core), [Biomass_borealDataPrep](https://github.com/PredictiveEcology/Biomass_borealDataPrep), [Biomass_Regeneration](https://github.com/PredictiveEcology/Biomass_regeneration), [LandMine](https://github.com/PredictiveEcology/LandMine) and [timeSinceFire](https://github.com/fRI-Research/timeSinceFire).
 
-### Mountain pine beetle ("MPBboreal") (Alex Chubaty - private)
+### Mountain pine beetle ("MPBboreal") (Alex Chubaty)
+
 - [mpbClimateData](https://github.com/achubaty/mpbClimateData)
 - [mpbManagement](https://github.com/achubaty/mpbManagement)
 - [mpbMassAttacksData](https://github.com/achubaty/mpbMassAttacksData)
@@ -83,9 +87,24 @@ LandWeb also uses [BiomassSpeciesData](https://github.com/eliotmcintire/BiomassS
 - [mpbRedTopGrowth](https://github.com/achubaty/mpbRedTopGrowth)
 - [mpbRedTopSpread](https://github.com/achubaty/mpbRedTopSpread)
 
+## Spruce Budworm ("TriSect") (Louis-Etienne Robert)
+
+- [Disperse](https://github.com/louisRobert/TriSect/tree/master/modules/Disperse)
+- [Impact](https://github.com/louisRobert/TriSect/tree/master/modules/Impact)
+- [InsectInit](https://github.com/louisRobert/TriSect/tree/master/modules/InsectInit)
+- [InsectOutput](https://github.com/louisRobert/TriSect/tree/master/modules/InsectOutput)
+- [RecruitAndDefoliate](https://github.com/louisRobert/TriSect/tree/master/modules/RecruitAndDefoliate)
+- [ReproMods](https://github.com/louisRobert/TriSect/tree/master/modules/ReproMods)
+- [SpringInsect](https://github.com/louisRobert/TriSect/tree/master/modules/SpringInsect)
+- [SpringPredator](https://github.com/louisRobert/TriSect/tree/master/modules/SpringPredator)
+
 ### Carbon 
 
-- [Carbon Budget Model](https://github.com/cboisvenue/RCBM) (Celine Boisvenue - private)
+- [CBM_core](https://github.com/PredictiveEcology/CBM_core) (Celine Boisvenue - private)
+- [CBM_dataPrep_SK](https://github.com/PredictiveEcology/CBM_dataPrep_SK) (Celine Boisvenue - private)
+- [CBM_dataPrep_RIA](https://github.com/PredictiveEcology/CBM_dataPrep_RIA) (Celine Boisvenue - private)
+- [CBM_defaults](https://github.com/PredictiveEcology/CBM_defaults) (Celine Boisvenue - private)
+- [CBM_vol2biomass](https://github.com/PredictiveEcology/CBM_dataPrep_SK) (Celine Boisvenue - private)
 
 ### Anthropogenic disturbances
 
@@ -93,7 +112,6 @@ LandWeb also uses [BiomassSpeciesData](https://github.com/eliotmcintire/BiomassS
 
 ### Unclassified 
 
-- [BiomassSpeciesData](https://github.com/eliotmcintire/BiomassSpeciesData) (Eliot McIntire - private)
 - [canDEM](https://github.com/achubaty/canDEM) (Alex Chubaty - private)
 - [canWind](https://github.com/achubaty/canWind) (Alex Chubaty - private)
 - [timeSinceFire](https://github.com/fRI-Research/timeSinceFire) ## could be generalized as 'time since disturbance'
