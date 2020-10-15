@@ -9,11 +9,14 @@
 
 #### Caribou
 
-- Environment and Climate Change Canada (Glenn Sutherland - private)
-    - [ECCC_CaribouPM](https://github.com/eliotmcintire/ECCC_CaribouPM)
-    - [ECCC_ScenarioBuilder](https://github.com/eliotmcintire/ECCC_ScenarioBuilder)
-    - [ECCC_CaribouPopnProjection](https://github.com/eliotmcintire/ECCC_CaribouPopnProjection)
-    - [ECCC_CaribouPopnPredictors](https://github.com/eliotmcintire/ECCC_CaribouPopnPredictors)
+##### Environment and Climate Change Canada
+
+_Glenn Sutherland_
+
+- [ECCC_CaribouPM](https://github.com/eliotmcintire/ECCC_CaribouPM) (private)
+- [ECCC_ScenarioBuilder](https://github.com/eliotmcintire/ECCC_ScenarioBuilder) (private)
+- [ECCC_CaribouPopnProjection](https://github.com/eliotmcintire/ECCC_CaribouPopnProjection) (private)
+- [ECCC_CaribouPopnPredictors](https://github.com/eliotmcintire/ECCC_CaribouPopnPredictors) (private)
 
 - CaribouRSF (private)
 - CaribouTEK (private)
@@ -47,36 +50,44 @@ _Eliot Mcintire, Yong Luo, Ceres Barros, Alex Chubaty, Ian Eddy, Tati Micheletti
 
 ### Fire
 
-- [fireSense](https://github.com/PredictiveEcology/fireSense) (Jean Marchal)
-    - Escape
-        - [fireSense_EscapeFit](https://github.com/PredictiveEcology/fireSense_EscapeFit)
-        - [fireSense_EscapePredict](https://github.com/PredictiveEcology/fireSense_EscapePredict)
-    - Fire Size
-        - [fireSense_SizeFit](https://github.com/eliotmcintire/PredictiveEcology/fireSense_SizeFit)
-        - [fireSense_SizePredict](https://github.com/PredictiveEcology/fireSense_SizePredict)
-    - Fire Spread
-        - [fireSense_SpreadFit](https://github.com/PredictiveEcology/fireSense_SpreadFit)
-        - [fireSense_SpreadPredict](https://github.com/PredictiveEcology/fireSense_SpreadPredict)
-    - Fire Frequency
-        - [fireSense_FrequencyFit](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_FrequencyFit)
-        - [fireSense_FrequencyPredict](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_FrequencyPredict)
-    - [Boreal_FireSenseDataPrep](https://github.com/achubaty/Boreal_FireSenseDataPrep) (CeresBarros - private)
-    - [fireSense_dataPrepFit](https://github.com/PredictiveEcology/fireSense_dataPrepFit)
+#### `fireSense`
 
+_Jean Marchal, Eliot McIntire, Steve Cumming, Ian Eddy, Tati Micheletti, Ceres Barros, Alex Chubaty_
+
+- [fireSense](https://github.com/PredictiveEcology/fireSense)
+- [fireSense_EscapeFit](https://github.com/PredictiveEcology/fireSense_EscapeFit)
+- [fireSense_EscapePredict](https://github.com/PredictiveEcology/fireSense_EscapePredict)
+- [fireSense_SizeFit](https://github.com/eliotmcintire/PredictiveEcology/fireSense_SizeFit)
+- [fireSense_SizePredict](https://github.com/PredictiveEcology/fireSense_SizePredict)
+- [fireSense_SpreadFit](https://github.com/PredictiveEcology/fireSense_SpreadFit)
+- [fireSense_SpreadPredict](https://github.com/PredictiveEcology/fireSense_SpreadPredict)
+- [fireSense_FrequencyFit](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_FrequencyFit)
+- [fireSense_FrequencyPredict](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_FrequencyPredict)
+
+- [Boreal_FireSenseDataPrep](https://github.com/achubaty/Boreal_FireSenseDataPrep)
+- [fireSense_dataPrepFit](https://github.com/PredictiveEcology/fireSense_dataPrepFit)
+
+#### Steve Cumming Fire Models (SCFM)
+
+_Steve Cumming, Eliot McIntire, Ian Eddy_
+
+- [ageModule](https://github.com/PredictiveEcology/scfm/tree/master/modules/ageModule)
+- [scfmDriver](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmDriver)
+- [scfmEscape](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmEscape)
+- [scfmIgnition](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmIginition)
+- [scfmLandcoverInit](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmLandcoverInit)
+- [scfmRegime](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmRegime)
+- [scfmSpread](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmSpread)
+
+#### Other fire modules
+
+- [Biomass_Fuels](https://github.com/PredictiveEcology/Biomass_fuels) (_Ceres Barros_)
 - fireSeverity
-- [LandMine](https://github.com/PredictiveEcology/LandMine) (Eliot McIntire and Dave Andison)
-- Steve Cumming Fire Models (SCFM) (Steve Cumming - private)
-    - [ageModule](https://github.com/PredictiveEcology/scfm/tree/master/modules/ageModule)
-    - [scfmDriver](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmDriver)
-    - [scfmEscape](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmEscape)
-    - [scfmIgnition](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmIginition)
-    - [scfmLandcoverInit](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmLandcoverInit)
-    - [scfmRegime](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmRegime)
-    - [scfmSpread](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmSpread)
+- [LandMine](https://github.com/PredictiveEcology/LandMine) (_Eliot McIntire, Dave Andison_)
 
-- [Biomass_Fuels](https://github.com/PredictiveEcology/Biomass_fuels) (Ceres Barros)
+### LandWeb
 
-### LandWeb (Alex Chubaty and Eliot McIntire - private)
+_Alex Chubaty, Eliot McIntire_
 
 - [LandWeb](https://github.com/PredictiveEcology/LandWeb/)
 - [LandWeb_preamble](https://github.com/fRI-Research/LandWeb_preamble)
