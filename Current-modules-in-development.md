@@ -95,7 +95,9 @@ _Alex Chubaty, Eliot McIntire_
 
 LandWeb also uses [Biomass_speciesData](https://github.com/PredictiveEcology/Biomass_speciesData), [Biomass_core](https://github.com/PredictiveEcology/Biomass_core), [Biomass_borealDataPrep](https://github.com/PredictiveEcology/Biomass_borealDataPrep), [Biomass_Regeneration](https://github.com/PredictiveEcology/Biomass_regeneration), [LandMine](https://github.com/PredictiveEcology/LandMine) and [timeSinceFire](https://github.com/fRI-Research/timeSinceFire).
 
-### Mountain pine beetle ("MPBboreal") (Alex Chubaty)
+### Mountain pine beetle ("MPBboreal")
+
+_Alex Chubaty, Eliot McIntire, Barry Cooke_
 
 - [mpbClimateData](https://github.com/achubaty/mpbClimateData)
 - [mpbManagement](https://github.com/achubaty/mpbManagement)
@@ -105,7 +107,9 @@ LandWeb also uses [Biomass_speciesData](https://github.com/PredictiveEcology/Bio
 - [mpbRedTopGrowth](https://github.com/achubaty/mpbRedTopGrowth)
 - [mpbRedTopSpread](https://github.com/achubaty/mpbRedTopSpread)
 
-## Spruce Budworm ("TriSect") (Louis-Etienne Robert)
+## Spruce Budworm ("TriSect")
+
+_Louis-Etienne Robert, Barry Cooke_
 
 - [Disperse](https://github.com/louisRobert/TriSect/tree/master/modules/Disperse)
 - [Impact](https://github.com/louisRobert/TriSect/tree/master/modules/Impact)
@@ -118,11 +122,13 @@ LandWeb also uses [Biomass_speciesData](https://github.com/PredictiveEcology/Bio
 
 ### Carbon 
 
-- [CBM_core](https://github.com/PredictiveEcology/CBM_core) (Celine Boisvenue - private)
-- [CBM_dataPrep_SK](https://github.com/PredictiveEcology/CBM_dataPrep_SK) (Celine Boisvenue - private)
-- [CBM_dataPrep_RIA](https://github.com/PredictiveEcology/CBM_dataPrep_RIA) (Celine Boisvenue - private)
-- [CBM_defaults](https://github.com/PredictiveEcology/CBM_defaults) (Celine Boisvenue - private)
-- [CBM_vol2biomass](https://github.com/PredictiveEcology/CBM_dataPrep_SK) (Celine Boisvenue - private)
+_Celine Boisvenue, Scott Morken, Ian Eddy, Alex Chubaty_
+
+- [CBM_core](https://github.com/PredictiveEcology/CBM_core) (private)
+- [CBM_dataPrep_SK](https://github.com/PredictiveEcology/CBM_dataPrep_SK) (private)
+- [CBM_dataPrep_RIA](https://github.com/PredictiveEcology/CBM_dataPrep_RIA) (private)
+- [CBM_defaults](https://github.com/PredictiveEcology/CBM_defaults) (private)
+- [CBM_vol2biomass](https://github.com/PredictiveEcology/CBM_dataPrep_SK) (private)
 
 ### Anthropogenic disturbances
 
