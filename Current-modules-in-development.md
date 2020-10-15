@@ -33,7 +33,7 @@ _Glenn Sutherland_
 
 A derivative of LANDIS-II Biomass Succession.
 
-_Eliot Mcintire, Yong Luo, Ceres Barros, Alex Chubaty, Ian Eddy, Tati Micheletti_
+_Eliot McIntire, Yong Luo, Ceres Barros, Alex Chubaty, Ian Eddy, Tati Micheletti_
 
 - [Biomass_borealDataPrep](https://github.com/PredictiveEcology/Biomass_borealDataPrep)
 - [Biomass_core](https://github.com/PredictiveEcology/Biomass_core)
