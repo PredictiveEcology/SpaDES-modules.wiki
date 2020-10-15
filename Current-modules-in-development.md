@@ -96,7 +96,9 @@ Main project repo: [LandWeb](https://github.com/PredictiveEcology/LandWeb/)
 
 LandWeb also uses [Biomass_speciesData](https://github.com/PredictiveEcology/Biomass_speciesData), [Biomass_core](https://github.com/PredictiveEcology/Biomass_core), [Biomass_borealDataPrep](https://github.com/PredictiveEcology/Biomass_borealDataPrep), [Biomass_regeneration](https://github.com/PredictiveEcology/Biomass_regeneration), [LandMine](https://github.com/PredictiveEcology/LandMine) and [timeSinceFire](https://github.com/fRI-Research/timeSinceFire).
 
-### Mountain pine beetle ("MPBboreal")
+### Insect disturbance
+
+#### Mountain pine beetle ("MPBboreal")
 
 _Alex Chubaty, Eliot McIntire, Barry Cooke_
 
@@ -108,7 +110,7 @@ _Alex Chubaty, Eliot McIntire, Barry Cooke_
 - [mpbRedTopGrowth](https://github.com/achubaty/mpbRedTopGrowth)
 - [mpbRedTopSpread](https://github.com/achubaty/mpbRedTopSpread)
 
-## Spruce Budworm ("TriSect")
+#### Spruce Budworm ("TriSect")
 
 _Louis-Etienne Robert, Barry Cooke_
 
