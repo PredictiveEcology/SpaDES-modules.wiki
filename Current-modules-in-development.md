@@ -11,7 +11,7 @@
 
 ##### Environment and Climate Change Canada
 
-_Glenn Sutherland_
+_Glenn Sutherland, Eliot McIntire_
 
 - [ECCC_CaribouPM](https://github.com/eliotmcintire/ECCC_CaribouPM) (private)
 - [ECCC_ScenarioBuilder](https://github.com/eliotmcintire/ECCC_ScenarioBuilder) (private)
@@ -63,6 +63,8 @@ _Jean Marchal, Eliot McIntire, Steve Cumming, Ian Eddy, Tati Micheletti, Ceres B
 - [fireSense_SpreadPredict](https://github.com/PredictiveEcology/fireSense_SpreadPredict)
 - [fireSense_FrequencyFit](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_FrequencyFit)
 - [fireSense_FrequencyPredict](https://github.com/eliotmcintire/McIntire-lab/tree/fireSense/modulesPrivate/fireSense_FrequencyPredict)
+
+
 
 - [Boreal_FireSenseDataPrep](https://github.com/achubaty/Boreal_FireSenseDataPrep)
 - [fireSense_dataPrepFit](https://github.com/PredictiveEcology/fireSense_dataPrepFit)
