@@ -46,7 +46,7 @@ _Eliot McIntire, Yong Luo, Ceres Barros, Alex Chubaty, Ian Eddy, Tati Micheletti
 
 ### Harvesting
 
-- [Wood Supply Simulation System](https://github.com/gparadis/ws3) (Greg Paradis)
+- [Wood Supply Simulation System](https://github.com/gparadis/ws3) and [spades_ws3](https://github.com/gparadis/spades_ws3) (Greg Paradis)
 
 ### Fire
 
