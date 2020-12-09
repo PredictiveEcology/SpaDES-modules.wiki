@@ -5,7 +5,7 @@
 #### Birds
 
 - boreal songbirds (Tati Micheletti - private)
-- waterfowl (Tati Micheletti - private)
+- waterfowl (Tati Micheletti - private -- Will be available in a couple of weeks)
 
 #### Caribou
 
