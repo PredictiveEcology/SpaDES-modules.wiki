@@ -1,11 +1,10 @@
 **To install one of these modules on your local machine, use the GitHub account and repository name together**
 ```
-# Get the function "getModule"
-source("https://raw.githubusercontent.com/PredictiveEcology/SpaDES-modules/master/R/getModule.R")
-
 # Choose module and choose what folder to install it in. You will have to remember this folder.
 # Choice 1 -- Normal Install
 # This is easier for people who do not use git yet
+# Get the function "getModule"
+source("https://raw.githubusercontent.com/PredictiveEcology/SpaDES-modules/master/R/getModule.R")
 getModule('PredictiveEcology/Biomass_core', modulePath = ".") 
 
 # Choice 2 -- Git Install
