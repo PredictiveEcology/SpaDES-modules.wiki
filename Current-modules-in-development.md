@@ -7,7 +7,9 @@ source("https://raw.githubusercontent.com/PredictiveEcology/SpaDES-modules/maste
 getModule('PredictiveEcology/Biomass_core', modulePath = ".") 
 ```
 
-**NOTE:** some of these are not yet publicly available. Please write to the contact person to gain access.
+**NOTE:** some of these are not yet publicly available. Please write to the contact person to gain access. 
+
+The `getModule` function above will work if you have a [GitHub Personal Access Token](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/creating-a-personal-access-token) that gives your user access to the private repository.
 
 ### Species at risk / conservation
 
