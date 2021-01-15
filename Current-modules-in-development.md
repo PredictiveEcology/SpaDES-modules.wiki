@@ -4,7 +4,7 @@
 # Choice 1 -- Normal Install
 # This is easier for people who do not use git yet
 # Get the function "getModule"
-source("https://raw.githubusercontent.com/PredictiveEcology/SpaDES-modules/master/R/getModule.R")
+source("https://raw.githubusercontent.com/PredictiveEcology/SpaDES-modules/master/R/SpaDES_Helpers.R")
 getModule('PredictiveEcology/Biomass_core', modulePath = ".") 
 
 # Choice 2 -- Git Install
