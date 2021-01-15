@@ -9,8 +9,8 @@ source("https://raw.githubusercontent.com/PredictiveEcology/SpaDES-modules/maste
 getModule('PredictiveEcology/Biomass_core', modulePath = ".") 
 
 # Choice 2 -- Git Install
-# This has the advantage that your source code will be linked to the main stream of the source code
-# Use git command line or your favorite Git client and fork/clone it with
+# This has the advantage that your source code will be linked to the main source code
+# Use git command line or your favorite Git client and fork/clone it with:
 git clone git@github.com:PredictiveEcology/Biomass_core
 ```
 
