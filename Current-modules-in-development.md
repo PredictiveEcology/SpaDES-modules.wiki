@@ -1,3 +1,12 @@
+**To install one of these modules on your local machine, use the GitHub account and repository name together**
+```
+# Get the function "getModule"
+file.edit('C:/Users/emcintir/AppData/Local/Temp/Rtmp6BfiAk/myModules/Biomass_core/Biomass_core.Rmd')
+
+# Choose module and choose what folder to install it in. You will have to remember this folder.
+getModule('PredictiveEcology/Biomass_core', modulePath = ".") 
+```
+
 **NOTE:** some of these are not yet publicly available. Please write to the contact person to gain access.
 
 ### Species at risk / conservation
