@@ -4,7 +4,14 @@
 source("https://raw.githubusercontent.com/PredictiveEcology/SpaDES-modules/master/R/getModule.R")
 
 # Choose module and choose what folder to install it in. You will have to remember this folder.
+# Choice 1 -- Normal Install
+# This is easier for people who do not use git yet
 getModule('PredictiveEcology/Biomass_core', modulePath = ".") 
+
+# Choice 2 -- Git Install
+# This has the advantage that your source code will be linked to the main stream of the source code
+# Use git command line or your favorite Git client and fork/clone it with
+git clone git@github.com:PredictiveEcology/Biomass_core
 ```
 
 **NOTE:** some of these are not yet publicly available. Please write to the contact person to gain access. 
