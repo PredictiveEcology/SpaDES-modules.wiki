@@ -1,5 +1,6 @@
 **To install one of these modules on your local machine, use the GitHub account and repository name together**
-```
+
+```r
 # Choose module and choose what folder to install it in. You will have to remember this folder.
 # Choice 1 -- Normal Install
 # This is easier for people who do not use git yet
@@ -116,30 +117,31 @@ LandWeb also uses [Biomass_speciesData](https://github.com/PredictiveEcology/Bio
 
 ### Insect disturbance
 
-#### Mountain pine beetle ("MPBboreal")
+#### Mountain pine beetle (`LandR_MPB`)
 
 _Alex Chubaty, Eliot McIntire, Barry Cooke_
+
+Mountain Pine Beetle Red Top Model, which evaluates short-run potential for MPB establishment, eruption, and spread.
 
 - [mpbClimateData](https://github.com/achubaty/mpbClimateData)
 - [mpbManagement](https://github.com/achubaty/mpbManagement)
 - [mpbMassAttacksData](https://github.com/achubaty/mpbMassAttacksData)
 - [mpbPine](https://github.com/achubaty/mpbPine)
 - [mpbRandomLandscapes](https://github.com/achubaty/mpbRandomLandscapes)
-- [mpbRedTopGrowth](https://github.com/achubaty/mpbRedTopGrowth)
 - [mpbRedTopSpread](https://github.com/achubaty/mpbRedTopSpread)
 
 #### Spruce Budworm ("TriSect")
 
 _Louis-Etienne Robert, Barry Cooke_
 
-- [Disperse](https://github.com/louisRobert/TriSect/tree/master/modules/Disperse)
-- [Impact](https://github.com/louisRobert/TriSect/tree/master/modules/Impact)
-- [InsectInit](https://github.com/louisRobert/TriSect/tree/master/modules/InsectInit)
-- [InsectOutput](https://github.com/louisRobert/TriSect/tree/master/modules/InsectOutput)
-- [RecruitAndDefoliate](https://github.com/louisRobert/TriSect/tree/master/modules/RecruitAndDefoliate)
-- [ReproMods](https://github.com/louisRobert/TriSect/tree/master/modules/ReproMods)
-- [SpringInsect](https://github.com/louisRobert/TriSect/tree/master/modules/SpringInsect)
-- [SpringPredator](https://github.com/louisRobert/TriSect/tree/master/modules/SpringPredator)
+- [Disperse](https://github.com/louisRobert/TriSect_Disperse)
+- [Impact](https://github.com/louisRobert/TriSect_Impact)
+- [InsectInit](https://github.com/louisRobert/TriSect_InsectInit)
+- [InsectOutput](https://github.com/louisRobert/TriSect_InsectOutput)
+- [RecruitAndDefoliate](https://github.com/louisRobert/TriSect_RecruitAndDefoliate)
+- [ReproMods](https://github.com/louisRobert/TriSect_ReproMods)
+- [SpringInsect](https://github.com/louisRobert/TriSect_SpringInsect)
+- [SpringPredator](https://github.com/louisRobert/TriSect_SpringPredator)
 
 ### Carbon 
 
