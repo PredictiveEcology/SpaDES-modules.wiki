@@ -96,8 +96,10 @@ _Steve Cumming, Eliot McIntire, Ian Eddy_
 - [scfmSpread](https://github.com/PredictiveEcology/scfm/tree/master/modules/scfmSpread)
 
 #### Other fire modules
-
-- [Biomass_Fuels](https://github.com/PredictiveEcology/Biomass_fuels) (_Ceres Barros_)
+- [Biomass_regenerationPM](https://github.com/eliotmcintire/Biomass_regenerationPM)
+- [Biomass_fireProperties](https://github.com/PredictiveEcology/Biomass_fireProperties) (_Ceres Barros_)
+- [Biomass_fuels](https://github.com/PredictiveEcology/Biomass_fuels) (_Ceres Barros_)
+- [Biomass_fuelsPFG](https://github.com/PredictiveEcology/Biomass_fuelsPFG) (_Ceres Barros_)
 - fireSeverity
 - [LandMine](https://github.com/PredictiveEcology/LandMine) (_Eliot McIntire, Dave Andison_)
 
