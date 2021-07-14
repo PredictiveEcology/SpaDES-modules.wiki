@@ -57,6 +57,7 @@ _Eliot McIntire, Yong Luo, Ceres Barros, Alex Chubaty, Ian Eddy, Tati Micheletti
 - [Biomass_core](https://github.com/PredictiveEcology/Biomass_core)
 - [Biomass_regeneration](https://github.com/eliotmcintire/Biomass_regeneration)
 - [Biomass_speciesData](https://github.com/PredictiveEcology/Biomass_speciesData)
+- [Biomass_speciesParameters](https://github.com/PredictiveEcology/Biomass_speciesParameters)
 - [Biomass_validationKNN ](https://github.com/PredictiveEcology/Biomass_validationKNN) (_Ceres Barros_)
 
 #### forestSuccessionFireSense
