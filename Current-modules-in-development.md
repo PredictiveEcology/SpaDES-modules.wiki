@@ -159,6 +159,14 @@ _Celine Boisvenue, Scott Morken, Ian Eddy, Alex Chubaty_
 
 - development (private)
 
+### Invasive species
+
+forest invasive alien species (Valentin Lafond)
+
+- [invasion](https://github.com/valentinelafond/invasion)
+- [mitigation](https://github.com/valentinelafond/mitigation)
+- [valuation](https://github.com/valentinelafond/valuation)
+
 ### Unclassified 
 
 - [canDEM](https://github.com/achubaty/canDEM) (Alex Chubaty - private)
