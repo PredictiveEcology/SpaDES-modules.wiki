@@ -49,7 +49,7 @@ _Glenn Sutherland, Eliot McIntire_
 
 #### LandR Biomass (Biomass Succession Vegetation Model)
 
-A derivative of LANDIS-II Biomass Succession.
+A derivative of LANDIS-II Biomass Succession v2.
 
 _Eliot McIntire, Yong Luo, Ceres Barros, Alex Chubaty, Ian Eddy, Tati Micheletti_
 
