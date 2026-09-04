@@ -134,8 +134,8 @@ _Eliot McIntire, Ian Eddy, Jean Marchal, Tati Micheletti, Alex Chubaty, Ceres Ba
 - [fireSense_dataPrepPredict](https://github.com/PredictiveEcology/fireSense_dataPrepPredict) 🟢 ·15 (_Ian Eddy, Eliot McIntire, Alex Chubaty_)
 - [fireSense_IgnitionFit](https://github.com/PredictiveEcology/fireSense_IgnitionFit) 🟢 ·18 (_Eliot McIntire, Ian Eddy, Jean Marchal_)
 - [fireSense_IgnitionPredict](https://github.com/PredictiveEcology/fireSense_IgnitionPredict) 🟢 ·16 (_Eliot McIntire, Ian Eddy, Jean Marchal_)
-- [fireSense_EscapeFit](https://github.com/PredictiveEcology/fireSense_EscapeFit) 🔵 ⚠ ·13 (_Eliot McIntire, Ian Eddy, Jean Marchal_)
-- [fireSense_EscapePredict](https://github.com/PredictiveEcology/fireSense_EscapePredict) 🔵 ⚠ ·13 (_Eliot McIntire, Ian Eddy, Jean Marchal_)
+- [fireSense_EscapeFit](https://github.com/PredictiveEcology/fireSense_EscapeFit) 🟢 ⚠ ·13 (_Eliot McIntire, Ian Eddy, Jean Marchal_)
+- [fireSense_EscapePredict](https://github.com/PredictiveEcology/fireSense_EscapePredict) 🟢 ⚠ ·13 (_Eliot McIntire, Ian Eddy, Jean Marchal_)
 - [fireSense_SpreadFit](https://github.com/PredictiveEcology/fireSense_SpreadFit) 🟢 ·18 (_Eliot McIntire, Tati Micheletti, Ian Eddy, Jean Marchal_)
 - [fireSense_SpreadPredict](https://github.com/PredictiveEcology/fireSense_SpreadPredict) 🟢 ·16 (_Eliot McIntire, Tati Micheletti, Ian Eddy, Jean Marchal_)
 - [fireSense_ELFs](https://github.com/PredictiveEcology/fireSense_ELFs) 🟢 ·4 — ecologically-based low fractal dimension polygons (_Eliot McIntire, Ian Eddy_)
@@ -144,18 +144,20 @@ _Eliot McIntire, Ian Eddy, Jean Marchal, Tati Micheletti, Alex Chubaty, Ceres Ba
 - [fireWeather](https://github.com/CeresBarros/fireWeather) 🟢 ⚠ — summarises weather data for fire modelling (_Ceres Barros_)
 - [fireSense_dataPrep](https://github.com/CeresBarros/fireSense_dataPrep) 🟢 ⚠ — weather, fire and fuel data prep (_Ceres Barros_)
 
-Older members of the family: [fireSense_SizeFit](https://github.com/PredictiveEcology/fireSense_SizeFit),
-[fireSense_SizePredict](https://github.com/PredictiveEcology/fireSense_SizePredict),
-[fireSense_NWT](https://github.com/PredictiveEcology/fireSense_NWT) (2019),
-[fireSense_NWT_DataPrep](https://github.com/PredictiveEcology/fireSense_NWT_DataPrep) (2019),
-[MDC_NWT_DataPrep](https://github.com/PredictiveEcology/MDC_NWT_DataPrep) (2019),
-[fireSense_dataPrep](https://github.com/PredictiveEcology/fireSense_dataPrep) (2021) — all by _Jean Marchal_ and colleagues.
+Older members of the family, all by _Jean Marchal_ and colleagues:
+
+- [fireSense_SizeFit](https://github.com/PredictiveEcology/fireSense_SizeFit) 🗄 ⚪ ⚠
+- [fireSense_SizePredict](https://github.com/PredictiveEcology/fireSense_SizePredict) 🗄 ⚪ ⚠
+- [fireSense_NWT](https://github.com/PredictiveEcology/fireSense_NWT) ⚪ ⚠
+- [fireSense_NWT_DataPrep](https://github.com/PredictiveEcology/fireSense_NWT_DataPrep) ⚪ ⚠
+- [MDC_NWT_DataPrep](https://github.com/PredictiveEcology/MDC_NWT_DataPrep) ⚪ ⚠
+- [fireSense_dataPrep](https://github.com/PredictiveEcology/fireSense_dataPrep) ⚪ ⚠
 
 ### SCFM — Steve Cumming Fire Model
 
 Ignition, escape and spread, calibrated from a fire regime.
 
-**[PredictiveEcology/scfm](https://github.com/PredictiveEcology/scfm)** 🟢 ⚠ ·21
+**[PredictiveEcology/scfm](https://github.com/PredictiveEcology/scfm)** 🟢 ⚠ ·19
 
 _Steve Cumming, Ian Eddy, Eliot McIntire, Alex Chubaty_
 
@@ -456,7 +458,7 @@ callers have to migrate first.
 - [LandWeb_preamble](https://github.com/PredictiveEcology/LandWeb_preamble) 🔵 ⚠ ·3
 - [fireSense_SizeFit](https://github.com/PredictiveEcology/fireSense_SizeFit) 🗄 ⚪ ⚠
 - [fireSense_SizePredict](https://github.com/PredictiveEcology/fireSense_SizePredict) 🗄 ⚪ ⚠
-- [scfmModules](https://github.com/PredictiveEcology/scfmModules) ⚪ — the pre-2019 SCFM collection → [scfm](https://github.com/PredictiveEcology/scfm)
+- [scfmModules](https://github.com/PredictiveEcology/scfmModules) — the pre-2019 SCFM collection → [scfm](https://github.com/PredictiveEcology/scfm)
 
 ---
 
@@ -464,6 +466,6 @@ callers have to migrate first.
 
 Modules maintained outside the accounts surveyed here:
 
-- [ws3](https://github.com/gparadis/ws3) 🟢 and [spades_ws3](https://github.com/UBC-FRESH/spades_ws3) — wood supply simulation (_Greg Paradis_)
-- [timeSinceFire](https://github.com/fRI-Research/timeSinceFire) 🟢 ·4, [LandWeb_preamble](https://github.com/fRI-Research/LandWeb_preamble), [LandWeb_output](https://github.com/fRI-Research/LandWeb_output) — fRI Research
+- [ws3](https://github.com/gparadis/ws3) and [spades_ws3](https://github.com/UBC-FRESH/spades_ws3) — wood supply simulation (_Greg Paradis_)
+- [timeSinceFire](https://github.com/fRI-Research/timeSinceFire) 🗄 🔵 ·4, [LandWeb_preamble](https://github.com/fRI-Research/LandWeb_preamble), [LandWeb_output](https://github.com/fRI-Research/LandWeb_output) — fRI Research
 - TriSect — spruce budworm modules (_Louis-Etienne Robert, Barry Cooke_); the repositories listed on earlier versions of this page are no longer public
