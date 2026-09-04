@@ -4,6 +4,7 @@
 - [Fire](https://github.com/PredictiveEcology/SpaDES-modules/wiki/Modules-list#fire)
 - [Forest carbon](https://github.com/PredictiveEcology/SpaDES-modules/wiki/Modules-list#forest-carbon)
 - [Harvesting and management](https://github.com/PredictiveEcology/SpaDES-modules/wiki/Modules-list#harvesting-and-forest-management)
+- [CASTOR (BC government)](https://github.com/PredictiveEcology/SpaDES-modules/wiki/Modules-list#castor-bc-government-forest-and-land-management)
 - [Insects and forest health](https://github.com/PredictiveEcology/SpaDES-modules/wiki/Modules-list#insects-and-forest-health)
 - [Caribou](https://github.com/PredictiveEcology/SpaDES-modules/wiki/Modules-list#caribou)
 - [Birds](https://github.com/PredictiveEcology/SpaDES-modules/wiki/Modules-list#birds)

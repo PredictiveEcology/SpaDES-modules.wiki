@@ -132,23 +132,29 @@ Older members of the family: [fireSense_SizeFit](https://github.com/PredictiveEc
 
 ### SCFM — Steve Cumming Fire Model
 
-Ignition, escape and spread, calibrated from a fire regime. These modules all
-live in folders inside a single repository:
-**[PredictiveEcology/scfm](https://github.com/PredictiveEcology/scfm)**.
+Ignition, escape and spread, calibrated from a fire regime.
+
+**[PredictiveEcology/scfm](https://github.com/PredictiveEcology/scfm)** 🟢 ⚠ ·21
 
 _Steve Cumming, Ian Eddy, Eliot McIntire, Alex Chubaty_
 
-- [scfmLandcoverInit](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmLandcoverInit) ⚪ ⚠
-- [scfmDataPrep](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmDataPrep) 🟢
-- [scfmRegime](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmRegime) ⚪
-- [scfmDriver](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmDriver) ⚪ ⚠
-- [scfmIgnition](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmIgnition) ⚪
-- [scfmEscape](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmEscape) 🟢
-- [scfmSpread](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmSpread) 🟢
-- [scfmDiagnostics](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmDiagnostics) 🟢
-- [ageModule](https://github.com/PredictiveEcology/scfm/tree/development/modules/ageModule) ⚪
-- [group_scfm](https://github.com/PredictiveEcology/scfm/tree/development/modules/group_scfm) ⚪ — runs the whole set as one
-- [andisonDriver](https://github.com/PredictiveEcology/scfm/tree/master/modules/andisonDriver) ⚪ ⚠ and [andisonDriver_dataPrep](https://github.com/PredictiveEcology/scfm/tree/master/modules/andisonDriver_dataPrep) (on `master`)
+This is **one repository**, not eleven modules. Everything below is a folder inside
+it, released and maintained together, so they all carry the repository's status
+shown above rather than a status of their own. Within it, `raster`/`sp` survive in
+`scfmLandcoverInit`, `scfmDriver` and the two `andisonDriver` modules.
+
+- [scfmLandcoverInit](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmLandcoverInit)
+- [scfmDataPrep](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmDataPrep)
+- [scfmRegime](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmRegime)
+- [scfmDriver](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmDriver)
+- [scfmIgnition](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmIgnition)
+- [scfmEscape](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmEscape)
+- [scfmSpread](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmSpread)
+- [scfmDiagnostics](https://github.com/PredictiveEcology/scfm/tree/development/modules/scfmDiagnostics)
+- [ageModule](https://github.com/PredictiveEcology/scfm/tree/development/modules/ageModule)
+- [group_scfm](https://github.com/PredictiveEcology/scfm/tree/development/modules/group_scfm) — runs the whole set as one
+- [andisonDriver](https://github.com/PredictiveEcology/scfm/tree/master/modules/andisonDriver) and [andisonDriver_dataPrep](https://github.com/PredictiveEcology/scfm/tree/master/modules/andisonDriver_dataPrep) — on `master` only
+
 
 ### Other fire modules
 
@@ -216,6 +222,36 @@ _Dominique Caron, Céline Boisvenue, Alex Chubaty_
 - [spades_ws3_landrAge](https://github.com/ianmseddy/spades_ws3_landrAge) 🔵 — keeps ws3 and LandR stand ages in step (_Ian Eddy_)
 - [historicalFireAndHarvest](https://github.com/ianmseddy/historicalFireAndHarvest) ⚪ ⚠ (_Ian Eddy_)
 - [forestHarvest-SpaDESmodule](https://github.com/CeresBarros/forestHarvest-SpaDESmodule) ⚪ ⚠ — a toy harvest model, good for learning (_Ceres Barros_)
+
+---
+
+## CASTOR: BC government forest and land management
+
+A decision-support model for forest management and caribou habitat in British
+Columbia, built by the BC Ministry of Forests. Unlike the SCFM set, each module is
+its **own repository** under [bcgov](https://github.com/bcgov), and they are run together from the parent
+project **[bcgov/castor](https://github.com/bcgov/castor)** 🟢.
+
+_Kyle Lochhead, Tyler Muhly, Elizabeth Kleynhans_
+
+Modules read 🔵 because the parent project is active (last change 2026-07-13) while
+the individual module repositories mostly are not. ·N counts are not shown here: the
+usage scan behind them covers the PredictiveEcology orbit, not bcgov, so a count would
+not be comparable with the rest of this page. Every CASTOR module still uses the
+retired `raster`/`sp` stack.
+
+- [dataCastor](https://github.com/bcgov/dataCastor) 🔵 ⚠ — builds and connects `castordb`, the SQLite database of forest state and zone constraints that the other modules read and update
+- [growingStockCastor](https://github.com/bcgov/growingStockCastor) 🔵 ⚠ — interpolates yield curves to update volume and ages the forest each time step
+- [forestryCastor](https://github.com/bcgov/forestryCastor) 🔵 ⚠ — harvest scheduling; explores the decision space for forestry and caribou impacts
+- [blockingCastor](https://github.com/bcgov/blockingCastor) 🔵 ⚠ — aggregates pixels into homogeneous cutblocks, by graph segmentation and agglomerative clustering
+- [roadCastor](https://github.com/bcgov/roadCastor) 🔵 ⚠ — simulates strategic road networks as a single target access problem, after Anderson and Nelson (2004)
+- [disturbanceCastor](https://github.com/bcgov/disturbanceCastor) 🔵 ⚠ — cumulative disturbance by zone, designed for forestry and caribou habitat
+- [survivalCastor](https://github.com/bcgov/caribouSurvivalCastor) 🔵 ⚠ — adult female caribou survival in herd ranges, after Wittmer et al. (2007) — note the repository is `caribouSurvivalCastor`
+- [fireCastor](https://github.com/bcgov/fireCastor) 🟢 ⚠ — wildfire simulation (_Elizabeth Kleynhans_)
+- [climateCastor](https://github.com/bcgov/climateCastor) 🔵 ⚠ — retrieves climate data via `climR` for any area in the province
+- [backCastor](https://github.com/bcgov/backCastor) 🔵 ⚠ — reconstructs the locations of cutblocks harvested in BC over roughly the past 50 years
+- [volumebyareaReportCastor](https://github.com/bcgov/volumeReportCastor) 🔵 ⚠ — reports harvested volume by area of interest through time — note the repository is `volumeReportCastor`
+- [uploadCastor](https://github.com/bcgov/uploadCastor) 🔵 ⚠ — uploads model outputs to a database
 
 ---
 
