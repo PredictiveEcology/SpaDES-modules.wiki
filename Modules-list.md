@@ -54,6 +54,27 @@ modules = file.path("PredictiveEcology/scfm@development/modules",
 | ⚠ | still uses the retired `raster` / `sp` packages, so may need work to run on a current stack |
 | ·N | number of public projects that list this module |
 
+**Which accounts were scanned.** Every public repository in these eight accounts was
+checked (a repository counts as a module if it has a `<name>.R` at its root):
+
+| account | public repos | modules found |
+|---|---|---|
+| [PredictiveEcology](https://github.com/PredictiveEcology) | 151 | 65 |
+| [tati-micheletti](https://github.com/tati-micheletti) | 134 | 58 |
+| [FOR-CAST](https://github.com/FOR-CAST) | 109 | 25 |
+| [CeresBarros](https://github.com/CeresBarros) | 87 | 30 |
+| [achubaty](https://github.com/achubaty) | 61 | 10 |
+| [ianmseddy](https://github.com/ianmseddy) | 54 | 11 |
+| [eliotmcintire](https://github.com/eliotmcintire) | 43 | 2 |
+| [cboisvenue](https://github.com/cboisvenue) | 20 | 6 |
+| **total** | **659** | **207** |
+
+Forks were dropped where the upstream is itself in this list, which is why the list is
+shorter than 207. The CASTOR section came from searching [bcgov](https://github.com/bcgov)
+for `castor` by name — the bcgov organisation as a whole was **not** scanned. Nor were
+the accounts under "Modules elsewhere". If your modules live somewhere else, say so and
+they will be added.
+
 How these were worked out: activity is counted on each repository's *live* branch
 (`development` where it exists, otherwise the default branch) — many default branches
 here are years behind. Usage comes from scanning the driver scripts (`global.R` and
